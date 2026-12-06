@@ -10,6 +10,8 @@ import AuditWorkbench from './components/AuditWorkbench';
 import ExportSection from './components/ExportSection';
 import Footer from './components/Footer';
 
+const API_BASE = 'https://nhai-rgig.onrender.com';
+
 export default function App() {
   const [booted, setBooted] = useState(false);
   const [theme, setTheme] = useState(() => localStorage.getItem('nhai_dpr_theme') || 'dark');
@@ -43,12 +45,12 @@ export default function App() {
   const [auditBanner, setAuditBanner] = useState('');
 
   useEffect(() => {
-    fetch('/api/health')
+    fetch(`${API_BASE}/api/health`)
       .then((r) => r.json())
       .then((d) => setGeminiConfigured(Boolean(d.gemini_configured)))
       .catch(() => {});
 
-    fetch('/api/sample-report')
+    fetch(`${API_BASE}/api/sample-report`)
       .then((r) => r.json())
       .then((d) => {
         if (d.observations) setObservations(d.observations);
@@ -61,7 +63,6 @@ export default function App() {
     const onScroll = () => {
       const docHeight = document.documentElement.scrollHeight - window.innerHeight;
       setScrollPct(docHeight > 0 ? Math.min(100, (window.scrollY / docHeight) * 100) : 0);
-
       const sections = ['hero', 'layers', 'chainage', 'workbench', 'export'];
       for (const id of [...sections].reverse()) {
         const el = document.getElementById(id);
@@ -89,7 +90,7 @@ export default function App() {
     setIsAuditing(true);
     setAuditBanner('');
     try {
-      const res = await fetch('/api/audit', {
+      const res = await fetch(`${API_BASE}/api/audit`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ data_dir: dataDir, use_ai: useAi, use_vision: useVision }),
@@ -115,7 +116,7 @@ export default function App() {
   const handleDownloadPdf = useCallback(async () => {
     setIsExportingPdf(true);
     try {
-      const res = await fetch('/api/export/pdf', {
+      const res = await fetch(`${API_BASE}/api/export/pdf`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -139,7 +140,6 @@ export default function App() {
     <div className="min-h-screen bg-[#080d14] text-[#f1f5f9]">
       <LiquidCursor theme={theme} />
       {!booted && <BootPreloader onDone={() => setBooted(true)} />}
-
       {/* Right-Edge Vertical Cyan -> Amber Scroll Progress Rail */}
       <div className="fixed right-2.5 top-24 bottom-8 w-[3px] rounded-full bg-[#94a3b8]/15 z-30 pointer-events-none hidden sm:block">
         <div
@@ -147,7 +147,6 @@ export default function App() {
           style={{ height: `${scrollPct}%` }}
         />
       </div>
-
       <Navbar
         activeSection={activeSection}
         onRunAudit={handleRunAudit}
@@ -155,20 +154,15 @@ export default function App() {
         theme={theme}
         onToggleTheme={toggleTheme}
       />
-
       <main>
         <HeroSection
           onRunAudit={handleRunAudit}
           isAuditing={isAuditing}
           totalFindings={stats.total}
         />
-
         <MarqueeBar />
-
         <OrbitalLayersSection stats={stats} />
-
         <ChainageTimeline spans={chainageSpans} />
-
         <AuditWorkbench
           observations={observations}
           onDecisionChange={handleDecisionChange}
@@ -183,14 +177,12 @@ export default function App() {
           isAuditing={isAuditing}
           auditBanner={auditBanner}
         />
-
         <ExportSection
           observations={observations}
           onDownloadPdf={handleDownloadPdf}
           isExportingPdf={isExportingPdf}
         />
       </main>
-
       <Footer />
     </div>
   );
