@@ -1,0 +1,280 @@
+[
+  {
+    "id": "BOQ-DUP-001",
+    "category": "BOQ & Cost Arithmetic",
+    "severity": "Minor",
+    "title": "Potential Duplicate BOQ Item in 'Abs-Furniture'",
+    "description": "Item description matches Row 19.",
+    "evidences": [
+      {
+        "document_name": "Cost Estimate - Road works (R4) (15.09.2026).xlsx",
+        "section_or_sheet": "Abs-Furniture",
+        "page_or_row": "Row 21 & Row 19",
+        "extracted_value": "NHAI Circular No. 12.38/2025 Item No. 2 (iii)"
+      }
+    ],
+    "code_clause": "MoRTH Standard Data Book / BOQ Non-Duplication",
+    "suggested_action": "Verify whether this is a legitimate separate sub-head or a duplicated cost item.",
+    "review_status": "Pending Officer Review",
+    "disclaimer": "Machine-generated finding \u2014 requires verification by NHAI Appraisal Officer."
+  },
+  {
+    "id": "XDOC-AMB-001",
+    "category": "Cross-Document Consistency",
+    "severity": "Advisory",
+    "title": "Uncertain Chainage Boundary Detection: Schedule A (NH-753B).pdf",
+    "description": "Detected span Km 116+670 to Km 172+900 via Explicit Project Range. 19 chainage mention(s) fall outside [116+670\u2013172+900]: 174+940 (p.2), 174+940 (p.2), 175+100 (p.2).",
+    "evidences": [
+      {
+        "document_name": "Schedule A (NH-753B).pdf",
+        "section_or_sheet": "Explicit Project Range",
+        "page_or_row": "Pages 1, 1",
+        "extracted_value": "Start: 116+670, End: 172+900 (Incidental filtered: 0)"
+      }
+    ],
+    "code_clause": "NHAI Model EPC Agreement \u2014 Schedule A/B Consistency",
+    "suggested_action": "Manually verify project start/end chainages against the Schedule A alignment table.",
+    "review_status": "Pending Officer Review",
+    "disclaimer": "Machine-generated finding \u2014 requires verification by NHAI Appraisal Officer."
+  },
+  {
+    "id": "XDOC-AMB-002",
+    "category": "Cross-Document Consistency",
+    "severity": "Advisory",
+    "title": "Uncertain Chainage Boundary Detection: TCS Schedule NH-753B (02-09-2026).pdf",
+    "description": "Detected span Km 116+670 to Km 172+900 via General Mentions (No Explicit Header Range). No explicit 'From...To' or 'Design Chainage' header found; derived from general chainage mentions.",
+    "evidences": [
+      {
+        "document_name": "TCS Schedule NH-753B (02-09-2026).pdf",
+        "section_or_sheet": "General Mentions (No Explicit Header Range)",
+        "page_or_row": "Pages 1, 5",
+        "extracted_value": "Start: 116+670, End: 172+900 (Incidental filtered: 0)"
+      }
+    ],
+    "code_clause": "NHAI Model EPC Agreement \u2014 Schedule A/B Consistency",
+    "suggested_action": "Manually verify project start/end chainages against the Schedule A alignment table.",
+    "review_status": "Pending Officer Review",
+    "disclaimer": "Machine-generated finding \u2014 requires verification by NHAI Appraisal Officer."
+  },
+  {
+    "id": "PKG-COMP-001",
+    "category": "Package Completeness",
+    "severity": "Advisory",
+    "title": "Mandatory DPR Annexure Not Detected: Road Safety Audit (RSA)",
+    "description": "Status: Not detected. Not found as a standalone file across 15 non-archive files nor in the TOC/first 25 pages of NH 753B Draft DPR (Main Report)-R1.pdf.",
+    "evidences": [
+      {
+        "document_name": "NH 753B Draft DPR (Main Report)-R1.pdf",
+        "section_or_sheet": "Directory & Main DPR Scan (Archives Ignored)",
+        "page_or_row": "15 files + Pages 1\u201325",
+        "extracted_value": "Searched keywords: road safety, safety audit, rsa"
+      }
+    ],
+    "code_clause": "IRC:SP:88-2019 \u2014 Mandatory Stage-1/2 Road Safety Audit",
+    "suggested_action": "Confirm whether Road Safety Audit (RSA) appears later in the Main DPR or upload the standalone annexure before PATSC review.",
+    "review_status": "Pending Officer Review",
+    "disclaimer": "Machine-generated finding \u2014 requires verification by NHAI Appraisal Officer."
+  },
+  {
+    "id": "PKG-EMB-002",
+    "category": "Package Completeness",
+    "severity": "Advisory",
+    "title": "Embedded in Main DPR (No Standalone File): Land Acquisition (LA) / 3A-3D Plan",
+    "description": "Status: Found inside the main DPR (NH 753B Draft DPR (Main Report)-R1.pdf). Confirm whether a standalone annexure is also required for PATSC.",
+    "evidences": [
+      {
+        "document_name": "NH 753B Draft DPR (Main Report)-R1.pdf",
+        "section_or_sheet": "Main DPR TOC / Text Scan",
+        "page_or_row": "TOC Bookmark (Page 46)",
+        "extracted_value": "8. Social Impact Assessment and Land Acquisition"
+      }
+    ],
+    "code_clause": "NH Act 1956 / NHAI Pre-Bid LA Readiness",
+    "suggested_action": "Verify that the embedded Land Acquisition (LA) / 3A-3D Plan chapter in NH 753B Draft DPR (Main Report)-R1.pdf is complete.",
+    "review_status": "Pending Officer Review",
+    "disclaimer": "Machine-generated finding \u2014 requires verification by NHAI Appraisal Officer."
+  },
+  {
+    "id": "PKG-COMP-003",
+    "category": "Package Completeness",
+    "severity": "Advisory",
+    "title": "Mandatory DPR Annexure Not Detected: Hydrological & Drainage Design",
+    "description": "Status: Not detected. Not found as a standalone file across 15 non-archive files nor in the TOC/first 25 pages of NH 753B Draft DPR (Main Report)-R1.pdf.",
+    "evidences": [
+      {
+        "document_name": "NH 753B Draft DPR (Main Report)-R1.pdf",
+        "section_or_sheet": "Directory & Main DPR Scan (Archives Ignored)",
+        "page_or_row": "15 files + Pages 1\u201325",
+        "extracted_value": "Searched keywords: hydrolog, drainage, culvert, cross drainage"
+      }
+    ],
+    "code_clause": "IRC:SP:13 / IRC:SP:42 \u2014 Drainage & Cross-Drainage",
+    "suggested_action": "Confirm whether Hydrological & Drainage Design appears later in the Main DPR or upload the standalone annexure before PATSC review.",
+    "review_status": "Pending Officer Review",
+    "disclaimer": "Machine-generated finding \u2014 requires verification by NHAI Appraisal Officer."
+  },
+  {
+    "id": "OBS-001",
+    "category": "Cross-Document Consistency",
+    "severity": "Major",
+    "title": "Service Road Discrepancy at Chainage 172+800 to 172+900",
+    "description": "Schedule B specifies a Service Road of 5.50m width on LHS and 0m on RHS (total 200m length, Remarks TCS-7B) from Design Chainage 172+800 to 172+900. However, the TCS Schedule (Sr. No. 126) defines this exact chainage range as 'Built-up Section with 5.50m Service Road on Both Side' using TCS-7B for a length of 100m, creating a direct conflict in side allocation and total length.",
+    "evidences": [
+      {
+        "document_name": "Schedule B (NH-753B).pdf",
+        "section_or_sheet": "2.8.2 Service roads/Slip roads/Connecting Roads",
+        "page_or_row": "Page 8",
+        "extracted_value": "172+800 to 172+900, Length: 100m LHS, 100m RHS (Total 200m), Width: 5.50m, Remarks: TCS-7B"
+      },
+      {
+        "document_name": "TCS Schedule NH-753B (02-09-2026).pdf",
+        "section_or_sheet": "TCS Schedule",
+        "page_or_row": "Page 5, Sr. 126",
+        "extracted_value": "172+800 to 172+900, Length: 100m, TCS-7B, Description: Built-up Section with 5.50m Service Road on Both Side"
+      }
+    ],
+    "code_clause": null,
+    "suggested_action": "Reconcile the service road side allocation and total length between Schedule B and the TCS Schedule for chainage 172+800 to 172+900 to ensure design alignment prior to execution.",
+    "review_status": "Pending Officer Review",
+    "disclaimer": "Automated verification against provided NHAI schedule excerpts."
+  },
+  {
+    "id": "OBS-002",
+    "category": "Cross-Document Consistency",
+    "severity": "Minor",
+    "title": "Slip Road Missing / Unscheduled Entries in Schedule B",
+    "description": "Schedule B section 2.8.4 lists slip roads up to Sr. No. 18 (ending at chainage 172+800). However, entries Sr. No. 19 and 20 in Schedule B describe truck lay byes / connecting roads at chainages 141+600 to 142+050 and 144+700 to 145+100 under the slip road table, whereas the TCS Schedule indicates various standard TCS codes for these chainages, creating bookkeeping confusion.",
+    "evidences": [
+      {
+        "document_name": "Schedule B (NH-753B).pdf",
+        "section_or_sheet": "2.8.4 Slip Road",
+        "page_or_row": "Page 8",
+        "extracted_value": "Sr. No. 19 (141+600 to 142+050) and Sr. No. 20 (144+700 to 145+100) listed under Slip Road table as Truck Lay Bye."
+      },
+      {
+        "document_name": "TCS Schedule NH-753B (02-09-2026).pdf",
+        "section_or_sheet": "TCS Schedule",
+        "page_or_row": "Page 3",
+        "extracted_value": "Chainages 141+310 to 144+870 mapped to various cutting and embankment TCS types without explicit truck laybye annotations."
+      }
+    ],
+    "code_clause": null,
+    "suggested_action": "Move truck lay-bye descriptions out of the slip road table in Schedule B to a dedicated section to maintain strict cross-document data hygiene.",
+    "review_status": "Pending Officer Review",
+    "disclaimer": "Automated verification against provided NHAI schedule excerpts."
+  },
+  {
+    "id": "OBS-003",
+    "category": "Technical Schedule Validation",
+    "severity": "Advisory",
+    "title": "Design Speed Restrictions for Sharp Curves",
+    "description": "Schedule B section 2.3.1 lists 8 specific sharp curve locations where design speed must be improved to at least 80 kmph, deviating from the normal 100 kmph design speed specified in section 2.2 for Plain & Rolling Terrain.",
+    "evidences": [
+      {
+        "document_name": "Schedule B (NH-753B).pdf",
+        "section_or_sheet": "2.3.1 Improvement of existing road geometrics",
+        "page_or_row": "Page 5",
+        "extracted_value": "Sharp Curve stretches such as 124+000 to 124+850 requiring design speed of at least 80 kmph."
+      }
+    ],
+    "code_clause": "IRC:SP:84-2019",
+    "suggested_action": "Ensure appropriate warning signs, advisory speed limits, and safety geometry adjustments are incorporated into the detailed design for all 8 listed sharp curve sections.",
+    "review_status": "Pending Officer Review",
+    "disclaimer": "Automated verification against provided NHAI schedule excerpts."
+  },
+  {
+    "id": "OBS-004",
+    "category": "Technical Validation (IRC/MoRTH)",
+    "severity": "Minor",
+    "title": "Earthen Shoulder MoRTH Clause 401 Compliance",
+    "description": "Schedule B section 2.5.7 mandates that the top 150 mm of the earthen shoulder on the shoulder side shall be constructed with well-graded naturals and morrum gravel crust stones or combinations conforming to MoRTH Clause 401.",
+    "evidences": [
+      {
+        "document_name": "Schedule B (NH-753B).pdf",
+        "section_or_sheet": "2.5.7 Type of shoulders",
+        "page_or_row": "Page 6",
+        "extracted_value": "Top 150 mm on earthen shoulder with well graded naturals and morrum gravel crust stones... confirming to Clause 401 of MoRTH specification"
+      }
+    ],
+    "code_clause": "MoRTH Clause 401 / IRC:SP:84-2019",
+    "suggested_action": "Ensure material submittals and quality control test reports during construction strictly verify compliance with MoRTH Clause 401 for all earthen shoulders.",
+    "review_status": "Pending Officer Review",
+    "disclaimer": "Automated verification against provided NHAI schedule excerpts."
+  },
+  {
+    "id": "OBS-005",
+    "category": "Technical Validation (IRC/MoRTH)",
+    "severity": "Advisory",
+    "title": "Automated & Intelligent Machine-aided Construction (AI-MC) Mandate",
+    "description": "Schedule B section 1 mandates that the contractor shall deploy Grading/Paving/Compaction Equipment fitted with AI-MC for finishing all grades, and submit digital physical progress data daily to a designated server/cloud.",
+    "evidences": [
+      {
+        "document_name": "Schedule B (NH-753B).pdf",
+        "section_or_sheet": "1 Widening of the Existing Highway",
+        "page_or_row": "Pages 2-3",
+        "extracted_value": "Deployment of Grading/Paving/Compaction Equipment fitted with System of Automated & Intelligent Machine-aided Construction (AI-MC)"
+      }
+    ],
+    "code_clause": "IRC Specifications",
+    "suggested_action": "Verify that the concessionaire has provisioned compatible AI-MC hardware/software and established server connectivity for daily data logs prior to embankment and subgrade construction.",
+    "review_status": "Pending Officer Review",
+    "disclaimer": "Automated verification against provided NHAI schedule excerpts."
+  },
+  {
+    "id": "OBS-TCS-01",
+    "category": "Engineering Drawing (Vision)",
+    "severity": "Minor",
+    "title": "Variable Earthen Shoulder Width Dimension Label",
+    "description": "[Source Drawing: NH 753B TCS -02-09-2026.pdf] The earthen shoulder width dimension is labeled as 'VARIES' without specifying the minimum and maximum allowable design range according to IRC standards.",
+    "evidences": [
+      {
+        "document_name": "NH 753B TCS -02-09-2026.pdf",
+        "section_or_sheet": "TCS-1",
+        "page_or_row": "Page 2",
+        "extracted_value": "VARIES"
+      }
+    ],
+    "code_clause": "IRC:SP:84",
+    "suggested_action": "Specify the exact permissible range (e.g., 1.5m to 2.0m) for the earthen shoulder where marked as 'VARIES'.",
+    "review_status": "Pending Officer Review",
+    "disclaimer": "Automated vision inspection based on provided engineering drawing."
+  },
+  {
+    "id": "OBS-TCS-02",
+    "category": "Engineering Drawing (Vision)",
+    "severity": "Advisory",
+    "title": "Minimum PROW Dimension Compliance",
+    "description": "[Source Drawing: NH 753B TCS -02-09-2026.pdf] Minimum Right of Way (PROW) is shown as 30000 mm (30m). Ensure this meets the ultimate requirement for 4-lane divided carriageway configurations per applicable IRC guidelines.",
+    "evidences": [
+      {
+        "document_name": "NH 753B TCS -02-09-2026.pdf",
+        "section_or_sheet": "TCS-1",
+        "page_or_row": "Page 2",
+        "extracted_value": "30000 MINIMUM PROW"
+      }
+    ],
+    "code_clause": "IRC:73",
+    "suggested_action": "Verify that utility corridors and side slopes fit comfortably within the 30m PROW boundary without encroachment.",
+    "review_status": "Pending Officer Review",
+    "disclaimer": "Automated vision inspection based on provided engineering drawing."
+  },
+  {
+    "id": "OBS-TCS-03",
+    "category": "Engineering Drawing (Vision)",
+    "severity": "Minor",
+    "title": "Cover Title Page Lacks Technical Details",
+    "description": "[Source Drawing: NH 753B TCS -02-09-2026.pdf] Page 1 contains only a title placeholder 'TYPICAL CROSS SECTION' without project identification, index, or revision numbers.",
+    "evidences": [
+      {
+        "document_name": "NH 753B TCS -02-09-2026.pdf",
+        "section_or_sheet": "Cover Page",
+        "page_or_row": "Page 1",
+        "extracted_value": "TYPICAL CROSS SECTION"
+      }
+    ],
+    "code_clause": null,
+    "suggested_action": "Include standard project metadata and drawing numbers on the cover or title sheet for document control.",
+    "review_status": "Pending Officer Review",
+    "disclaimer": "Automated vision inspection based on provided engineering drawing."
+  }
+]
